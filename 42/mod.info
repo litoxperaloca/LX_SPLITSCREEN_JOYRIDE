@@ -1,0 +1,10 @@
+name=LX Joyride Split-Screen + Gamepad [B42]
+id=LX_SPLITSCREEN_JOYRIDE
+author=litoxperaloca
+description=[EN] Joyride for two players on one PC, with a controller each. While you ride outside, D-pad up opens the Joyride wheel directly, with button hints on your half of the screen. Touching the right stick without a weapon no longer breaks your pose or hides a leaning driver. If you fall off, an open wheel closes and gives your controller back. A stutter while braking no longer throws you off without warning. No roof, hood or jumping in helicopters. It only works while somebody rides outside. Nothing of Joyride is redistributed: its files are read from your installed copy and patched in memory. If an update changes a snippet, that patch is skipped and you are told on screen. Must load AFTER it.
+description=<LINE>
+description=[ES] Joyride para dos jugadores en la misma PC, con un mando cada uno. Viajando afuera, la cruceta arriba abre directo la rueda de Joyride, con la ayuda de botones en tu mitad de la pantalla. Tocar el stick derecho sin arma ya no te corta la pose ni hace desaparecer al conductor asomado. Si te caés, la rueda abierta se cierra y te devuelve el mando. Un tirón de la PC al frenar ya no te tira sin aviso. En los helicópteros no hay techo, capó ni saltos. Solo trabaja mientras alguien viaja afuera. No se redistribuye nada de Joyride: sus archivos se leen de tu copia instalada y se parchean en memoria. Si una actualización cambia un fragmento, ese parche se omite y se avisa en pantalla. Debe cargar DESPUÉS.
+modversion=0.1.0
+versionMin=42.23
+require=\Joyride
+loadModAfter=\Joyride

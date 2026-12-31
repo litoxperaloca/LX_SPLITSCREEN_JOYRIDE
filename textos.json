@@ -1,0 +1,22 @@
+{
+  "UI_LXJR_hint_choose": {
+    "EN": "Right stick: choose",
+    "ES": "Stick derecho: elegir",
+    "RU": "Правый стик: выбор"
+  },
+  "UI_LXJR_hint_accept": {
+    "EN": "D-pad up: accept",
+    "ES": "Cruceta arriba: aceptar",
+    "RU": "Крестовина вверх: принять"
+  },
+  "UI_LXJR_hint_close": {
+    "EN": "B: close",
+    "ES": "B: cerrar",
+    "RU": "B: закрыть"
+  },
+  "UI_LXJR_vehicle": {
+    "EN": "Vehicle menu",
+    "ES": "Menú del vehículo",
+    "RU": "Меню машины"
+  }
+}

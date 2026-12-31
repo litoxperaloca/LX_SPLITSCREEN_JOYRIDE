@@ -1,0 +1,18 @@
+{
+    "Sandbox_Joyride": "Joyride",
+    "Sandbox_Joyride_AllowOutside": "Permitir viajar afuera",
+    "Sandbox_Joyride_AllowOutside_tooltip": "Sentarse en la ventana, el techo, el capó y las cajas de camioneta. Asomarse por la ventana se puede siempre.",
+    "Sandbox_Joyride_FallRisk": "Riesgo de caerse",
+    "Sandbox_Joyride_FallRisk_tooltip": "Con qué facilidad las curvas cerradas, las frenadas y los choques tiran a la gente.",
+    "Sandbox_Joyride_FallRisk_option1": "Ninguno",
+    "Sandbox_Joyride_FallRisk_option2": "Bajo",
+    "Sandbox_Joyride_FallRisk_option3": "Normal",
+    "Sandbox_Joyride_FallRisk_option4": "Alto",
+    "Sandbox_Joyride_FallDamage": "Daño al caerse",
+    "Sandbox_Joyride_FallDamage_tooltip": "Depende de la velocidad. Saltar duele la mitad que caerse. Caerse no hace daño si está apagado el daño a jugadores por choques.",
+    "Sandbox_Joyride_FallDamage_option1": "Ninguno",
+    "Sandbox_Joyride_FallDamage_option2": "Leve",
+    "Sandbox_Joyride_FallDamage_option3": "Normal",
+    "Sandbox_Joyride_WindRelief": "El viento baja el estrés",
+    "Sandbox_Joyride_WindRelief_tooltip": "Viajar afuera a buena velocidad baja de a poco el estrés, el aburrimiento y la tristeza."
+}
