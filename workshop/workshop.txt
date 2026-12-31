@@ -1,0 +1,74 @@
+version=1
+id=
+title=LX Joyride Split-Screen + Gamepad [B42]
+description=[h1]LX Joyride Split-Screen + Gamepad[/h1]
+description=Splitscreen / split screen / local couch co-op support for Joyride in Project Zomboid Build 42 (B42), for two players with a controller each.
+description=Lean out of the window, sit on the sill, ride on the roof or in the truck bed while your friend drives, both on the same PC.
+description=
+description=[h2]What it does[/h2]
+description=[list]
+description=[*][b]The wheel, one press away[/b] - While you ride outside, D-pad up opens the Joyride wheel directly, with button hints inside your half of the screen.
+description=[*][b]The right stick no longer breaks your pose[/b] - Touching it without a weapon made you drop the pose, or made a leaning driver disappear.
+description=[*][b]Falling off gives your controller back[/b] - An open wheel used to stay up and keep it.
+description=[*][b]A stutter no longer throws you off[/b] - One hitch while braking could use up almost all your grip without warning.
+description=[*][b]No roof or hood on helicopters[/b] - And no jumping off in mid-air. Leaning out still works.
+description=[*][b]NPCs stay inside[/b] - People sitting in another car of the same model no longer show through the bodywork.
+description=[*][b]Light[/b] - Nothing runs per frame while nobody rides outside.
+description=[*][b]Joyride in Spanish[/b] - Menus and sandbox options.
+description=[*][b]None of Joyride's code is redistributed[/b] - Its files are read from your installed copy, patched in memory and run from there.
+description=[/list]
+description=[b]Requires:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3862988809]Joyride[/url]
+description=[b]Load it AFTER[/b] Joyride.
+description=[b]Install:[/b] Subscribe, then enable both under Mods in the main menu.
+description=[b]Settings:[/b] the Joyride page of the sandbox options. This patch adds none.
+description=[b]First release:[/b] so far tested only outside the game, with its Lua engine and two simulated controllers. If something looks wrong in your game, please report it on GitHub.
+description=[b]License:[/b] CC0 1.0 - public domain.
+description=[b]Full details:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Español[/h2]
+description=Joyride en pantalla dividida (splitscreen, pantalla partida, coop local de sillón) para Project Zomboid Build 42 (B42), para dos jugadores con un mando cada uno.
+description=Asomate por la ventana, sentate en el marco o viajá en el techo o en la caja de la camioneta mientras tu amigo maneja, los dos en la misma PC.
+description=
+description=[h2]Qué hace[/h2]
+description=[list]
+description=[*][b]La rueda, a un botón[/b] - Viajando afuera, la cruceta arriba abre directo la rueda de Joyride, con la ayuda de botones en tu mitad de la pantalla.
+description=[*][b]El stick derecho ya no te corta la pose[/b] - Tocarlo sin un arma en la mano la cortaba, o hacía desaparecer al conductor asomado.
+description=[*][b]Caerte te devuelve el mando[/b] - Antes la rueda abierta se quedaba con él.
+description=[*][b]Un tirón de la PC ya no te tira[/b] - Uno solo al frenar podía gastar casi todo el agarre sin aviso.
+description=[*][b]Sin techo ni capó en los helicópteros[/b] - Tampoco se salta en vuelo. Asomarse se puede.
+description=[*][b]Los NPC se quedan adentro[/b] - Los que van en otro auto del mismo modelo ya no se ven a través de la carrocería.
+description=[*][b]Liviano[/b] - Sin nadie afuera no hace nada por cuadro.
+description=[*][b]Joyride en español[/b] - Los menús y las opciones de la partida.
+description=[*][b]No se redistribuye el código de Joyride[/b] - Sus archivos se leen de tu copia instalada, se parchean en memoria y se ejecutan desde ahí.
+description=[/list]
+description=[b]Requiere:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3862988809]Joyride[/url]
+description=[b]Cargá este DESPUÉS de[/b] Joyride.
+description=[b]Instalación:[/b] Suscribite y activá los dos en Mods, en el menú principal.
+description=[b]Opciones:[/b] la página Joyride de las opciones de la partida. Este parche no agrega ninguna.
+description=[b]Primera versión:[/b] por ahora probada solo fuera del juego, con su motor de Lua y dos mandos simulados. Si algo anda mal en tu partida, avisá en GitHub.
+description=[b]Licencia:[/b] CC0 1.0 - dominio público.
+description=[b]Detalle completo:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Русский[/h2]
+description=Поддержка разделённого экрана (splitscreen, локальный кооп) и геймпадов для Joyride в Project Zomboid Build 42 (B42).
+description=
+description=[h2]Что делает[/h2]
+description=[list]
+description=[*][b]Меню Joyride одной кнопкой[/b] - Снаружи машины его открывает крестовина вверх, с подсказками на вашей половине экрана.
+description=[*][b]Правый стик не сбивает позу[/b] - Раньше это случалось и без оружия в руках.
+description=[*][b]После падения геймпад снова ваш[/b] - Открытое меню закрывается.
+description=[*][b]Рывок игры больше не сбрасывает вас[/b] - При торможении он мог съесть почти весь запас хватки.
+description=[*][b]На вертолётах - только высунуться[/b] - Без крыши, капота и прыжков в полёте.
+description=[/list]
+description=[b]Требует:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3862988809]Joyride[/url]
+description=[b]Загружать ПОСЛЕ[/b] Joyride.
+description=[b]Первая версия:[/b] проверена пока только вне игры. Об ошибках пишите на GitHub.
+description=[b]Лицензия:[/b] CC0 1.0.
+description=[b]Подробности:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[b]If these mods made your co-op run work, you can buy me a coffee:[/b] [url=https://ko-fi.com/litoxperaloca]ko-fi.com/litoxperaloca[/url]
+tags=Build 42;Multiplayer;Vehicles;Misc
+visibility=public
