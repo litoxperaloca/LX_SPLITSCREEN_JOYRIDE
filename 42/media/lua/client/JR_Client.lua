@@ -6,6 +6,7 @@
 require "LXJR_Core"
 require "LXJR_Ride"
 require "LXJR_Wheel"
+require "LXJR_Aim"
 
 return LXJR.LoadPatched("media/lua/client/JR_Client.lua", {
     {
@@ -139,6 +140,16 @@ local function showSeats(vehicle, seat) LXJR.showSeat(Client.shown, vehicle, sea
 ]=],
         repl = [=[
     if rider.unsent and isClient() and now - (rider.sentAt or 0) >= AIM_MS then
+]=],
+    },
+    {
+        id = "recordar_hacia_donde_apuntaba",
+        count = 1,
+        find = [=[
+    rider.w, rider.d = w, d
+]=],
+        repl = [=[
+    rider.w, rider.d, rider.lastD = w, d, d or rider.lastD
 ]=],
     },
     {

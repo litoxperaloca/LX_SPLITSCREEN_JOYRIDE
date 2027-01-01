@@ -6,7 +6,7 @@
     redistribuye ni se pisa en disco.
 
     Aca va lo que usan cliente y servidor. LXJR_Ride (cliente) decide cuando trabaja el mod y que se dibuja;
-    LXJR_Wheel (cliente), la rueda con mando.
+    LXJR_Wheel (cliente), la rueda con mando; LXJR_Aim (cliente), hacia donde se puede acertar desde afuera.
 ]]
 
 LXJR = LXJR or {}
