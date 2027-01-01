@@ -11,6 +11,7 @@ description=[*][b]The wheel, one press away[/b] - While you ride outside, D-pad 
 description=[*][b]The right stick no longer breaks your pose[/b] - Touching it without a weapon made you drop the pose, or made a leaning driver disappear.
 description=[*][b]Falling off gives your controller back[/b] - An open wheel used to stay up and keep it.
 description=[*][b]A stutter no longer throws you off[/b] - One hitch while braking could use up almost all your grip without warning.
+description=[*][b]Shoot all around from the roof[/b] - The game only let you hit things on your own side of the car. From the truck bed, everywhere except forward, over the cab.
 description=[*][b]No roof or hood on helicopters[/b] - And no jumping off in mid-air. Leaning out still works.
 description=[*][b]NPCs stay inside[/b] - People sitting in another car of the same model no longer show through the bodywork.
 description=[*][b]Light[/b] - Nothing runs per frame while nobody rides outside.
@@ -21,7 +22,7 @@ description=[b]Requires:[/b] [url=https://steamcommunity.com/sharedfiles/filedet
 description=[b]Load it AFTER[/b] Joyride.
 description=[b]Install:[/b] Subscribe, then enable both under Mods in the main menu.
 description=[b]Settings:[/b] the Joyride page of the sandbox options. This patch adds none.
-description=[b]First release:[/b] so far tested only outside the game, with its Lua engine and two simulated controllers. If something looks wrong in your game, please report it on GitHub.
+description=[b]First release:[/b] so far tested mostly outside the game, with its Lua engine and two simulated controllers. If something looks wrong in your game, please report it on GitHub.
 description=[b]License:[/b] CC0 1.0 - public domain.
 description=[b]Full details:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE]GitHub[/url]
 description=
@@ -36,6 +37,7 @@ description=[*][b]La rueda, a un botón[/b] - Viajando afuera, la cruceta arriba
 description=[*][b]El stick derecho ya no te corta la pose[/b] - Tocarlo sin un arma en la mano la cortaba, o hacía desaparecer al conductor asomado.
 description=[*][b]Caerte te devuelve el mando[/b] - Antes la rueda abierta se quedaba con él.
 description=[*][b]Un tirón de la PC ya no te tira[/b] - Uno solo al frenar podía gastar casi todo el agarre sin aviso.
+description=[*][b]Desde el techo se dispara a todos lados[/b] - El juego solo dejaba acertar hacia tu costado del auto. Desde la caja, a todos menos hacia adelante, que lo tapa la cabina.
 description=[*][b]Sin techo ni capó en los helicópteros[/b] - Tampoco se salta en vuelo. Asomarse se puede.
 description=[*][b]Los NPC se quedan adentro[/b] - Los que van en otro auto del mismo modelo ya no se ven a través de la carrocería.
 description=[*][b]Liviano[/b] - Sin nadie afuera no hace nada por cuadro.
@@ -46,7 +48,7 @@ description=[b]Requiere:[/b] [url=https://steamcommunity.com/sharedfiles/filedet
 description=[b]Cargá este DESPUÉS de[/b] Joyride.
 description=[b]Instalación:[/b] Suscribite y activá los dos en Mods, en el menú principal.
 description=[b]Opciones:[/b] la página Joyride de las opciones de la partida. Este parche no agrega ninguna.
-description=[b]Primera versión:[/b] por ahora probada solo fuera del juego, con su motor de Lua y dos mandos simulados. Si algo anda mal en tu partida, avisá en GitHub.
+description=[b]Primera versión:[/b] por ahora probada casi toda fuera del juego, con su motor de Lua y dos mandos simulados. Si algo anda mal en tu partida, avisá en GitHub.
 description=[b]Licencia:[/b] CC0 1.0 - dominio público.
 description=[b]Detalle completo:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE]GitHub[/url]
 description=
@@ -60,11 +62,12 @@ description=[*][b]Меню Joyride одной кнопкой[/b] - Снаруж�
 description=[*][b]Правый стик не сбивает позу[/b] - Раньше это случалось и без оружия в руках.
 description=[*][b]После падения геймпад снова ваш[/b] - Открытое меню закрывается.
 description=[*][b]Рывок игры больше не сбрасывает вас[/b] - При торможении он мог съесть почти весь запас хватки.
+description=[*][b]С крыши можно стрелять во все стороны[/b] - Из кузова - во все, кроме как вперёд, через кабину.
 description=[*][b]На вертолётах - только высунуться[/b] - Без крыши, капота и прыжков в полёте.
 description=[/list]
 description=[b]Требует:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3862988809]Joyride[/url]
 description=[b]Загружать ПОСЛЕ[/b] Joyride.
-description=[b]Первая версия:[/b] проверена пока только вне игры. Об ошибках пишите на GitHub.
+description=[b]Первая версия:[/b] проверена пока в основном вне игры. Об ошибках пишите на GitHub.
 description=[b]Лицензия:[/b] CC0 1.0.
 description=[b]Подробности:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE]GitHub[/url]
 description=

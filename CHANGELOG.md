@@ -1,5 +1,15 @@
 # Cambios
 
+## 0.2.0 (2026-12-31)
+
+### Disparar desde afuera
+
+- Desde el techo se acierta hacia los 360 grados. El juego trata a quien va en un vehículo como si tirara por su ventanilla: hacia adelante, hacia atrás y hacia el otro costado la bala salía, pero con 0 % de acierto.
+- Desde la caja, a todos lados menos hacia adelante, que lo tapa la cabina (22,5 grados a cada lado del frente).
+- Adentro, en la ventana y en el capó queda como estaba. La velocidad del auto sigue restando acierto.
+
+Probado con la cuenta de acierto real del juego en 20736 combinaciones de rumbo, lado, distancia y dirección. Falta verlo en partida.
+
 ## 0.1.0 (2026-12-30)
 
 Primera versión, para Joyride 1.0.5 y el juego 42.23. Probada solo fuera del juego.
