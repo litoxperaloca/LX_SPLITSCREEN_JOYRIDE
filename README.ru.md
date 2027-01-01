@@ -1,0 +1,137 @@
+<p align="center"><a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE"><img src=".github/img/portada.ru.jpg" alt="Joyride Split. Один ведёт. Другой стреляет с крыши." width="100%"></a></p>
+
+<p align="center">
+  <a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE/archive/refs/heads/main.zip"><img src=".github/img/b-zip.ru.svg" alt="Скачать ZIP"></a>
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3862988809"><img src=".github/img/b-orig.ru.svg" alt="Оригинальный мод"></a>
+  <a href="#mods"><img src=".github/img/b-todos.ru.svg" alt="Все моды LX"></a>
+</p>
+
+<div align="center">
+
+[English](README.md) · [Español](README.es.md) · **Русский**
+
+`Project Zomboid B42.23+` · `CC0` · [Что нового](CHANGELOG.md)
+
+</div>
+
+# LX Joyride Split-Screen + Gamepad
+
+[Joyride](https://steamcommunity.com/sharedfiles/filedetails/?id=3862988809) на разделённом экране: два игрока на одном ПК, у каждого свой геймпад.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">Высуньтесь из окна или поезжайте на крыше или в кузове, пока друг ведёт.</td>
+    <td width="33%" valign="top">Колесо Joyride открывается одной кнопкой: крестовина вверх.</td>
+    <td width="33%" valign="top">С крыши можно попасть в любую сторону.</td>
+  </tr>
+</table>
+
+> [!NOTE]
+> **Ранняя версия.** Проверена в основном вне игры, на её движке Lua и с двумя имитированными геймпадами. Углы стрельбы из 0.2.0 ещё нужно проверить в настоящей игре. По сети ведёт себя как оригинал с этими исправлениями; на сервере не проверялась.
+
+<h3><img src=".github/img/t-hace.ru.svg" alt="Что делает" width="100%"></h3>
+
+- **Меню Joyride одной кнопкой.** Снаружи машины его открывает крестовина вверх, с подсказками на вашей половине экрана.
+- **Правый стик не сбивает позу.** Раньше это случалось и без оружия в руках.
+- **После падения геймпад снова ваш.** Открытое меню закрывается.
+- **Рывок игры больше не сбрасывает вас.** При торможении он мог съесть почти весь запас хватки.
+- **С крыши можно стрелять во все стороны.** Из кузова - во все, кроме как вперёд, через кабину.
+- **На вертолётах - только высунуться.** Без крыши, капота и прыжков в полёте.
+- **Файлы Joyride не распространяются.** Они читаются из вашей копии и меняются в памяти. Если обновление изменит фрагмент, этот патч пропускается, а на экране появится предупреждение.
+
+<h3><img src=".github/img/t-mando.ru.svg" alt="С геймпада" width="100%"></h3>
+
+| Где | Что делать |
+|---|---|
+| Сидя в машине | Удерживайте крестовину вверх, выберите **Joyride** правым стиком и отпустите. Затем выберите место. |
+| Снаружи на ходу | Удерживайте крестовину вверх: позы, другие места, обратно внутрь, прыжок и меню транспорта. |
+| Стоя рядом с машиной | Удерживайте крестовину вверх: забраться на крышу или в кузов. |
+| Во втором колесе | Выберите правым стиком, затем снова нажмите и отпустите крестовину. <kbd>B</kbd> закрывает. |
+| Чтобы стрелять снаружи | Правый стик с оружием в руках и <kbd>RT</kbd>. |
+
+С крыши можно попасть в любую сторону, из кузова — во все, кроме как вперёд, через кабину. Внутри, в окне и на капоте игра по-прежнему даёт попадать только со своей стороны машины. Скорость всё так же снижает точность.
+
+<h3><img src=".github/img/t-instalar.ru.svg" alt="Установка" width="100%"></h3>
+
+**Требует:** [Joyride](https://steamcommunity.com/sharedfiles/filedetails/?id=3862988809).
+
+1. **Скачайте ZIP.** В Steam мода пока нет: [скачайте его здесь](https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE/archive/refs/heads/main.zip), распакуйте и скопируйте папку к своим модам, как описано ниже. В Steam подпишитесь на [Joyride](https://steamcommunity.com/sharedfiles/filedetails/?id=3862988809).
+2. **LX ставьте ниже.** В разделе **Mods** главного меню включите все, этот после Joyride. В `mod.info` это уже указано. Достаточно включить один раз для всех игроков. У сохранений свой список модов: измените его и там.
+
+<details>
+<summary><b>Установка вручную</b></summary>
+
+1. Скачайте [ZIP](https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE/archive/refs/heads/main.zip) и распакуйте его.
+2. Переименуйте папку `LX_SPLITSCREEN_JOYRIDE-main` в `LX_SPLITSCREEN_JOYRIDE` и скопируйте её в папку модов:
+   - Windows: `C:\Users\<вы>\Zomboid\mods\`
+   - Linux: `~/Zomboid/mods/`
+   - macOS: `~/Library/Application Support/Zomboid/mods/`
+3. Должно получиться `...\Zomboid\mods\LX_SPLITSCREEN_JOYRIDE\42\mod.info`. Запустите игру, откройте **Mods** и включите мод.
+
+</details>
+
+<h3><img src=".github/img/t-opciones.ru.svg" alt="Настройки" width="100%"></h3>
+
+Этот патч их не добавляет. Обычные настройки — на странице Joyride в настройках песочницы.
+
+<a name="mods"></a>
+
+<h3><img src=".github/img/t-suite.ru.svg" alt="Ещё моды для двоих" width="100%"></h3>
+
+**Моды спрашивают, кто «игрок». Всегда отвечает первый.** Разделённый экран — режим с наибольшим числом ошибок в стабильной B42, а лучшие моды рассчитаны на одного игрока или на онлайн. С геймпадом ещё хуже: новое прицеливание не даёт даже выстрелить в лежащего зомби. Моды LX закрывают этот разрыв. Каждый работает отдельно: ставьте только то, что нужно.
+
+<p align="center">
+<a href="https://github.com/litoxperaloca/LX_SplitAim"><img src=".github/img/m-split-aim.jpg" alt="Split Aim. Снова попадайте по тому, кто ползёт у ваших ног." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_BanditsSplit"><img src=".github/img/m-bandits-split.jpg" alt="Bandits Split. Бандиты наконец знают, что вас двое." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_Extraction_mode_Splitscreen_gamepad"><img src=".github/img/m-extraction.jpg" alt="Extraction Mode. Вошли вдвоём. Вышли вдвоём." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_ALifeSplit"><img src=".github/img/m-a-life-split.jpg" alt="A-Life Split. NPC видят вас обоих. И действуют соответственно." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_CoopFixes"><img src=".github/img/m-coop-fixes.jpg" alt="Co-op Fixes. Этот мод ставьте первым." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_HeliPackSplit"><img src=".github/img/m-heli-pack.jpg" alt="Heli Pack Split. Второй игрок тоже летает." width="15%"></a>
+<img src=".github/img/m-joyride-aca.jpg" alt="Joyride Split. Один ведёт. Другой стреляет с крыши." width="15%">
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_CONTEXTMENU_BUILDING"><img src=".github/img/m-quick-build.jpg" alt="Quick Build. Стройте без гигантского окна." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE"><img src=".github/img/m-starter-kit.jpg" alt="Starter Kit. Дробовик, мачете и рюкзак с первой минуты." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_SKILLS_IMPROVE"><img src=".github/img/m-skills-boost.jpg" alt="Skills Boost. Начните с боя, а не с прокачки." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_NextGenNPCSplit"><img src=".github/img/m-nextgen-npc.jpg" alt="NextGen NPC Split. Эми готовит на вас обоих." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend"><img src=".github/img/m-revive-friend.jpg" alt="Revive Friend Split. Одна кнопка, чтобы поднять друга." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo"><img src=".github/img/m-yo-te-llevo.jpg" alt="Yo Te Llevo Split. Рана в ноге? Забирайся на плечо." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL"><img src=".github/img/m-last-hospital.jpg" alt="Last Hospital Split. Одна история на двоих." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_TheodoreSplit"><img src=".github/img/m-theodore.jpg" alt="Theodore Split. Ваш сын наконец видит вас обоих." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_NPCBasesSplit"><img src=".github/img/m-npc-bases.jpg" alt="NPC Bases Split. Карта заселяется, пока вы путешествуете." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_HydeCoSplit"><img src=".github/img/m-underground.jpg" alt="Knox Underground Split. Спускайтесь вдвоём. У каждого своя маска." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_TEXTURE_OPTIMIZER"><img src=".github/img/m-texture-optimizer.jpg" alt="Texture Optimizer. Появилась машина, а экран не замер." width="15%"></a>
+</p>
+
+<details>
+<summary><b>Что делает каждый</b></summary>
+
+- [LX Split Aim](https://github.com/litoxperaloca/LX_SplitAim). Снова попадайте по тому, кто ползёт у ваших ног.
+- [LX Bandits Split-Screen Fix](https://github.com/litoxperaloca/LX_BanditsSplit). Бандиты наконец знают, что вас двое.
+- [LX Extraction Mode Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_Extraction_mode_Splitscreen_gamepad). Вошли вдвоём. Вышли вдвоём.
+- [LX A-Life Split-Screen Fix](https://github.com/litoxperaloca/LX_ALifeSplit). NPC видят вас обоих. И действуют соответственно.
+- [LX Coop Fixes](https://github.com/litoxperaloca/LX_CoopFixes). Этот мод ставьте первым.
+- [LX Heli Pack Split-Screen Fix](https://github.com/litoxperaloca/LX_HeliPackSplit). Второй игрок тоже летает.
+- [LX Split-Screen Quick Build](https://github.com/litoxperaloca/LX_SPLITSCREEN_CONTEXTMENU_BUILDING). Стройте без гигантского окна.
+- [LX Split-Screen Welcome Package](https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE). Дробовик, мачете и рюкзак с первой минуты.
+- [LX Split-Screen Skills Boost](https://github.com/litoxperaloca/LX_SPLITSCREEN_SKILLS_IMPROVE). Начните с боя, а не с прокачки.
+- [LX NextGen NPC Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_NextGenNPCSplit). Эми готовит на вас обоих.
+- [LX Revive Friend Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend). Одна кнопка, чтобы поднять друга.
+- [LX Yo Te Llevo Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo). Рана в ноге? Забирайся на плечо.
+- [LX Last Hospital Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL). Одна история на двоих.
+- [LX Theodore Split-Screen Fix](https://github.com/litoxperaloca/LX_TheodoreSplit). Ваш сын наконец видит вас обоих.
+- [LX NPC Bases Split-Screen Fix](https://github.com/litoxperaloca/LX_NPCBasesSplit). Карта заселяется, пока вы путешествуете.
+- [LX HydeCo Underground Split-Screen Fix](https://github.com/litoxperaloca/LX_HydeCoSplit). Спускайтесь вдвоём. У каждого своя маска.
+- [LX Split-Screen Texture Optimizer](https://github.com/litoxperaloca/LX_SPLITSCREEN_TEXTURE_OPTIMIZER). Появилась машина, а экран не замер.
+
+</details>
+
+Нашли ошибку? [Напишите здесь](https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE/issues) и приложите конец файла `console.txt`.
+
+Если эти моды починили ваш кооп, можете угостить меня кофе.
+
+<a href="https://ko-fi.com/T2O829VMQJ"><img src=".github/img/b-cafe.ru.svg" alt="Угостить кофе"></a>
+
+### Лицензия
+
+**CC0 1.0 Universal**, общественное достояние. Делайте что угодно: копируйте, меняйте, добавляйте в сборки, публикуйте, продавайте. Разрешение и указание автора не нужны, но всегда приятны. См. [`LICENSE`](LICENSE).
+
+<p align="center"><sub>Моды сделал <a href="https://github.com/litoxperaloca">litoxperaloca</a>, без связи с The Indie Stone. Project Zomboid принадлежит им, а каждый оригинальный мод — его автору.</sub></p>
